@@ -1,5 +1,13 @@
 # Lead Scoring Model for X Education
 
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E.svg)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458.svg)
+![Logistic Regression](https://img.shields.io/badge/Model-Logistic%20Regression-green.svg)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626.svg)
+
+This case study develops an end-to-end Logistic Regression lead scoring model using Python, Pandas, and Scikit-learn to predict prospect conversion probabilities for X Education. By combining Recursive Feature Elimination (RFE), VIF-based multicollinearity checks, and probability cut-off optimization, the model scores leads from 0 to 100 so sales teams can prioritize high-intent "Hot Leads."
+
 ## Problem Statement
 
 X Education, an online education company offering industry-relevant courses, faces a challenge with low lead conversion rates.  Despite attracting a large number of website visitors through various marketing channels, only a small percentage (30 out of 100) convert into paying customers on average. To address this, X Education aims to identify the most promising leads, termed "Hot Leads," and improve their overall lead conversion rate.
@@ -121,3 +129,7 @@ By implementing this lead scoring model, X Education can:
 *   **Personalize Customer Engagement:** Tailor communication and engagement strategies based on lead scores and associated characteristics.
 
 This model provides a valuable tool for X Education to enhance its lead conversion process and drive business growth.
+
+---
+
+**Author:** [Anil Goud Gunda](https://github.com/Anigunda)
